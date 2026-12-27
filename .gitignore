@@ -1,0 +1,29 @@
+# Secrets & Environment (WAJIB DIBLOKIR)
+.env
+.env.*
+!.env.example
+*.env
+
+# Python / Virtual Environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Node / Frontend Dependencies
+node_modules/
+dist/
+
+# Databases & Local Generated Data
+*.db
+*.sqlite
+*.sqlite3
+exports/*.ics
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
