@@ -27,3 +27,5 @@ exports/*.ics
 Thumbs.db
 .vscode/
 .idea/
+
+*.pyc

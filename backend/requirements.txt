@@ -1,0 +1,17 @@
+# Install & upgrade ke versi terbaru yang sudah di-patch CVE:
+#   pip install --upgrade -r requirements.txt
+#   pip-audit
+# Pastikan 0 kerentanan High/Critical sebelum demo & pengumpulan.
+fastapi
+starlette
+uvicorn[standard]
+sqlmodel
+sqlalchemy
+psycopg[binary]
+pgvector
+PyJWT
+bcrypt
+python-multipart
+python-dotenv
+aiosqlite
+pip-audit
